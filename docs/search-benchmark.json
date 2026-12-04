@@ -1,0 +1,8 @@
+{
+  "catalog_songs": 1799,
+  "simulated_tracks": 10000,
+  "queries": 30,
+  "p95_ms": 92.72,
+  "max_ms": 102.02,
+  "scope": "已构建的关联服务搜索；不包含扫描、文件检查、UI渲染或网络"
+}

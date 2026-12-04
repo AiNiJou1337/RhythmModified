@@ -1,0 +1,17 @@
+{
+    "version": "1.2.1",
+    "tag_name": "v1.2.1",
+    "release_url": "https://github.com/Daozhu1007/RhythmAlign/releases/tag/v1.2.1",
+    "setup": {
+        "name": "RhythmAlign_v1.2.1_Setup.exe",
+        "url": "https://github.com/Daozhu1007/RhythmAlign/releases/download/v1.2.1/RhythmAlign_v1.2.1_Setup.exe",
+        "size": 118711694,
+        "sha256": "EE925C3BEFB2DF526339B11D8CC9422CC39ECAD71BDA88025DFC76BA58331D5A"
+    },
+    "portable": {
+        "name": "RhythmAlign-v1.2.1-Portable.zip",
+        "url": "https://github.com/Daozhu1007/RhythmAlign/releases/download/v1.2.1/RhythmAlign-v1.2.1-Portable.zip",
+        "size": 180789856,
+        "sha256": "12AAB8525BD1978218E8C4328689B9FAD245E03C8DD61BF13C7A998BDAA46515"
+    }
+}

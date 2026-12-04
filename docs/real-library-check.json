@@ -1,0 +1,15 @@
+{
+  "source_root": "E:\\非工作资源\\ADX铺面\\CIRCLE",
+  "source_writes": false,
+  "scan_seconds": 14.691,
+  "load_seconds": 2.699,
+  "indexed_tracks": 1884,
+  "updated": 1884,
+  "missing": 0,
+  "errors": [],
+  "alias_search_ms": 56.39,
+  "alias_candidates": 2,
+  "ordinary_found": true,
+  "utage_found": true,
+  "sample_metadata_hashes_unchanged": true
+}

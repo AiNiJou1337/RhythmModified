@@ -1,0 +1,16 @@
+[
+  {
+    "check": "--smoke-test",
+    "exit_code": 0
+  },
+  {
+    "check": "--smoke-test-media",
+    "exit_code": 0,
+    "media": {
+      "status": "passed",
+      "songs": 1799,
+      "audio_features": true,
+      "export_decode": true
+    }
+  }
+]

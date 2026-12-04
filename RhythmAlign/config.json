@@ -1,0 +1,21 @@
+{
+    "Settings": {
+        "Bitrate": "10000k",
+        "CheckUpdatesOnStartup": false,
+        "IgnoredUpdateTag": "",
+        "Language": "zh_CN",
+        "OpenFolder": true,
+        "StreamCopy": true,
+        "ThemeAutoMigrated": true,
+        "UseGPU": false
+    },
+    "QFluentWidgets": {
+        "FontFamilies": [
+            "Segoe UI",
+            "Microsoft YaHei",
+            "PingFang SC"
+        ],
+        "ThemeColor": "#ff009faa",
+        "ThemeMode": "Auto"
+    }
+}
